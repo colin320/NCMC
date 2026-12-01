@@ -6,7 +6,6 @@ import Icon from '../../components/Icon.astro';
 import FaqList from '../../components/FaqList.astro';
 import EstimateForm from '../../components/EstimateForm.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
-import ConfirmNote from '../../components/ConfirmNote.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import { business, telHref } from '../../data/business';
 import { serviceSchema, faqSchema } from '../../lib/schema';
@@ -21,7 +20,7 @@ const d = service.data;
 const { Content } = await render(service);
 const all = await getCollection('services');
 const related = d.related.map((id) => all.find((s) => s.id === id)).filter(Boolean);
-const projects = (await getCollection('projects')).filter((p) => p.data.services.some((s) => d.projectTags.includes(s)));
+const projects = (await getCollection('projects', ({ data }) => !data.draft)).filter((p) => p.data.services.some((s) => d.projectTags.includes(s)));
 const url = new URL(Astro.url.pathname, Astro.site).toString();
 
 const formPreselect: Record<string, string> = {
@@ -36,7 +35,6 @@ const formPreselect: Record<string, string> = {
   schema={[serviceSchema({ name: d.name, serviceType: d.serviceType, url, description: d.answer }), faqSchema(d.faqs)]}
   ogImage={d.image}
 >
-  <ConfirmNote note={d.confirmNote} />
   <section class="container-x grid gap-10 pb-12 pt-8 md:grid-cols-[1.2fr_1fr] md:items-start md:pb-16 md:pt-10">
     <div class="min-w-0">
       <p class="label-note">Service · Topsail Island &amp; Hampstead</p>
@@ -69,7 +67,7 @@ const formPreselect: Record<string, string> = {
       </div>
       <div class="min-w-0">
         <h2 class="text-3xl">How much does it cost?</h2>
-        <p class="mt-4">We price each project after a free site visit, and you get a written estimate. <span class="todo">TODO_CONFIRM: publishable price range or "starting at" figure</span></p>
+        <p class="mt-4">We price each project after a free site visit, and you get a written estimate.</p>
         {d.image && (
           <Fragment>
             <h3 class="mt-6 text-lg">What drives the price?</h3>

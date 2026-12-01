@@ -1,11 +1,11 @@
 ---
 /**
- * Renders a business fact. Unconfirmed placeholders render as a visible yellow
- * TODO_CONFIRM tag so they are impossible to miss in review.
+ * Renders a business fact. Unconfirmed values (TODO_CONFIRM placeholders) render
+ * nothing, so pages omit them instead of showing a placeholder. Open items are
+ * tracked in docs/LAUNCH-CHECKLIST.md.
  */
 import { isConfirmed } from '../data/business';
 interface Props { value: unknown; }
 const { value } = Astro.props;
-const ok = isConfirmed(value);
 ---
-{ok ? <Fragment>{String(value)}</Fragment> : <span class="todo">{String(value ?? 'TODO_CONFIRM')}</span>}
+{isConfirmed(value) && <Fragment>{String(value)}</Fragment>}

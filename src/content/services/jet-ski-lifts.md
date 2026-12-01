@@ -39,4 +39,4 @@ projectTags: [jet-ski-lifts]
 | Launch | Winch or motor lowers the PWC | Ride on, push off |
 | Best for | Fixed piers | Floating dock setups and frequent riders |
 
-On a fixed pier, a swinger lift is usually the simpler option. If you already have a floating dock, or you ride often and want to get on the water quickly, a drive-on float tends to fit better. Our [North Topsail Beach project](/projects/north-topsail-beach-seawall-dock-lifts/) used both: a 1,500 lb swinger lift for one jet ski and a WaveArmor float for the second. For the boat itself, see [boat lifts](/services/boat-lifts/).
+On a fixed pier, a swinger lift is usually the simpler option. If you already have a floating dock, or you ride often and want to get on the water quickly, a drive-on float tends to fit better. One of our North Topsail Beach projects used both: a 1,500 lb swinger lift for one jet ski and a WaveArmor float for the second. For the boat itself, see [boat lifts](/services/boat-lifts/).

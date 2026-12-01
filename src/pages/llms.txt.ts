@@ -5,7 +5,7 @@ import { business as B, isConfirmed, fullAddress } from '../data/business';
 export const GET: APIRoute = async ({ site }) => {
   const u = (p: string) => new URL(p, site).toString();
   const services = (await getCollection('services')).sort((a, b) => a.data.order - b.data.order);
-  const projects = await getCollection('projects');
+  const projects = await getCollection('projects', ({ data }) => !data.draft);
   const addr = [B.address.street, B.address.city, B.address.postalCode].every(isConfirmed) ? fullAddress() : null;
   const body = `# ${B.name}
 

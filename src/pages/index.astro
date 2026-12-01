@@ -122,7 +122,7 @@ const quickTypes = projectTypes.filter((p) => p.value !== 'other');
         <dl class="mt-10 grid max-w-[640px] grid-cols-3 gap-4 border-t border-white/15 pt-6 text-sm">
           <div><dt class="text-white/65">License</dt><dd class="mt-1 font-semibold text-white">{B.licenseLabel}</dd></div>
           <div><dt class="text-white/65">Insured</dt><dd class="mt-1 font-semibold text-white">Fully insured</dd></div>
-          <div><dt class="text-white/65">Since</dt><dd class="mt-1 font-semibold text-white">{isConfirmed(B.yearFounded) ? B.yearFounded : <span class="todo">TODO_CONFIRM</span>}</dd></div>
+          <div><dt class="text-white/65">Since</dt><dd class="mt-1 font-semibold text-white">{B.yearFounded}</dd></div>
         </dl>
       </div>
 

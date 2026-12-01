@@ -50,4 +50,4 @@ Interlocking vinyl sheets go into the ground along the bank and become the wall.
 | Maintenance | Low | Higher |
 | Look | Clean, uniform | Traditional |
 
-You can see a finished vinyl wall in our [North Topsail Beach case study](/projects/north-topsail-beach-seawall-dock-lifts/). If the bulkhead is fine but the dock in front of it isn't, see [dock repair](/services/dock-repair/).
+You can see a finished vinyl wall in our [project photos](/projects/). If the bulkhead is fine but the dock in front of it isn't, see [dock repair](/services/dock-repair/).

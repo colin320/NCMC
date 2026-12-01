@@ -4,13 +4,15 @@ Status: **draft, pending client review.** Nothing below has been confirmed with 
 
 Launch gate: `npm run build && npm run check:placeholders` must report zero `TODO_CONFIRM` placeholders.
 
+**2026-12-01:** the client asked for all on-page placeholder call-outs to be removed. Unconfirmed facts are now simply left off the pages (`Fact` renders nothing for them), so the launch gate passes. The open items in section 1 below are still open: they are just no longer visible on the site. Add each one to the site as the client supplies it.
+
 ## 1. Placeholders to confirm (all live in one place unless noted)
 
 | Item | Where to fix | Notes |
 |---|---|---|
 | Owner name | `src/data/business.ts` > `owner.name` | |
-| Owner story / bio | `business.ts` > `owner.bio` | 2 to 4 sentences, owner's words |
-| Owner headshot or crew photo | `src/pages/about.astro` | Replace placeholder box |
+| Owner story / bio | `business.ts` > `owner.bio` | Optional now: About page uses the client's own copy (2026-12-01) |
+| Owner headshot or crew photo | `src/pages/about.astro` | Optional: not shown on the current About page |
 | ~~Street address~~ | done 2026-12-01 | 511 Sound Rd, Holly Ridge, NC 28445. Make GBP match exactly. Optional: add `geo` lat/long once confirmed from GBP |
 | ~~Hours~~ | done 2026-12-01 | Monday to Friday, 8 AM to 5 PM |
 | ~~License~~ | done 2026-12-01 | Client wording: "Licensed general contractor" (`licenseLabel`). No license number shown anywhere, including the footer |
@@ -22,13 +24,13 @@ Launch gate: `npm run build && npm run check:placeholders` must report zero `TOD
 | Schema priceRange | `business.ts` > `priceRange` | |
 | Google Business Profile URL | `business.ts` > `social.googleBusinessProfile` | |
 | Town list + priority | `business.ts` > `areas` | Set by Dyno 2026-11-19: Surf City, Hampstead, Topsail Beach, North Topsail Beach (no Wilmington). Confirm the client is happy to drop the other towns |
-| Permits: do they handle CAMA + sealed drawings? | `business.ts` > `handlesPermits`, then update `faqs.ts` "Who applies for the permit?" and service copy | |
+| ~~Permits~~ | done 2026-12-01 | Client About copy: help with design and layout plus all CAMA, Army Corps of Engineers and county/city permitting. FAQ updated |
 | Lead time | `business.ts` > `leadTime` | Not rendered yet |
 | Publishable price ranges | Service page template `src/pages/services/[slug].astro` ("How much does it cost?") | Per-service figures; consider a `priceRange` field in each service file |
 | ~~SMS consent wording~~ | done 2026-12-01 | Current wording approved by the client |
 | Privacy policy approval | `src/pages/privacy.astro` | Client/counsel review |
 | Dredging | removed 2026-11-19 | Client does not offer dredging. Do not add it back |
-| North Topsail project: year, photos, permission to name town, challenge/solution/timeline | `src/content/projects/north-topsail-beach-seawall-dock-lifts.md` | Client quote only if real |
+| North Topsail case study | `src/content/projects/north-topsail-beach-seawall-dock-lifts.md` | Unpublished 2026-12-01 (`draft: true`, client asked to remove the case study section). Data still feeds the home supplier strip. To republish: year, photos, challenge/solution/timeline, then `draft: false` |
 | Tide Tamer as the lift brand on that project | `boat-lifts.md` FAQ | Brief lists Tide Tamer as a supplier credit; confirm |
 | ~~Photo permission~~ | done 2026-12-01 | Client confirmed permission to use all supplied photos. Towns per photo provided by Dyno 2026-11-19 (Hampstead: seawall pier, cabinet, composite covered pier; Topsail Beach: marsh gazebo, walkway build, gangway/floating dock; Surf City: long pier with lifts, twin lifts x2, pier bench) |
 

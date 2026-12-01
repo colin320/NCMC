@@ -45,6 +45,8 @@ const projects = defineCollection({
       photos: z.array(z.object({ src: image(), alt: z.string() })).default([]),
       source: z.string(),
       confirmNote: z.string().optional(),
+      /** Unpublished: no page, not listed or linked. Data may still be used (e.g. supplier strip). */
+      draft: z.boolean().default(false),
     }),
 });
 

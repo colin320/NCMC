@@ -1,4 +1,7 @@
 ---
+# Unpublished 2026-12-01 (client asked to remove the case study section). Data is still used for the
+# home page supplier strip. To republish: add year, photos, challenge/solution/timeline, then set draft: false.
+draft: true
 title: 300 ft Vinyl Seawall & Dock with Elevator Lift, North Topsail Beach
 metaTitle: Vinyl Seawall, Dock & Lifts in North Topsail Beach, NC
 metaDescription: "300 ft of CMI vinyl seawall, a 250 ft dock with a bridge section, an elevator boat lift and a PWC lift, built in North Topsail Beach, NC."
@@ -19,7 +22,6 @@ specs:
 suppliers: [Decks & Docks, "Guy C. Lee Building Materials (Sneads Ferry)", WaveArmor, Tide Tamer]
 year: "TODO_CONFIRM: year completed"
 source: Project details from the NC Marine Construction Facebook page.
-confirmNote: Confirm year, photos, and permission to name the town. Add the challenge, solution and timeline from the owner, plus a client quote only if the client provides a real one.
 ---
 
 ## The project
@@ -30,10 +32,3 @@ Out at the end there's an elevator lift for the boat and a 1,500 lb swinger for 
 
 More on the pieces is on our [seawalls and bulkheads](/services/seawalls-bulkheads/), [boat lifts](/services/boat-lifts/) and [jet ski lifts](/services/jet-ski-lifts/) pages.
 
-## The challenge
-
-<span class="todo">TODO_CONFIRM: site challenge (water depth, access, existing structures, etc.) in the owner's words</span>
-
-## The solution
-
-<span class="todo">TODO_CONFIRM: how the crew solved it, and the build timeline</span>

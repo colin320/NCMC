@@ -39,7 +39,6 @@ const h = 'label-note text-white/60';
       <ul class="mt-4 space-y-2 text-sm">
         {B.areas.map((a) => <li>{a.areaPage ? <a class="hover:text-white" href={a.areaPage}>{a.name}</a> : <span>{a.name}</span>}</li>)}
       </ul>
-      {!B.areasConfirmed && <p class="mt-2 text-sm"><span class="todo">TODO_CONFIRM: town list</span></p>}
       <ul class="mt-6 flex gap-5 text-sm">
         <li><a class="text-white underline underline-offset-2" href={B.social.facebook} rel="me noopener" target="_blank">Facebook</a></li>
         <li><a class="text-white underline underline-offset-2" href={B.social.instagram} rel="me noopener" target="_blank">Instagram</a></li>

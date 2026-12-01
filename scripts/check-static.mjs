@@ -1,6 +1,6 @@
 // QA: confirm key content is present in raw static HTML (what AI crawlers see without JS).
 import { readFileSync, existsSync } from 'node:fs';
-const pages = ['index.html', 'services/index.html', 'services/boat-lifts/index.html', 'projects/north-topsail-beach-seawall-dock-lifts/index.html', 'contact/index.html', 'faq/index.html', 'about/index.html'];
+const pages = ['index.html', 'services/index.html', 'services/boat-lifts/index.html', 'projects/index.html', 'contact/index.html', 'faq/index.html', 'about/index.html'];
 let fail = 0;
 for (const p of pages) {
   const f = `dist/${p}`;

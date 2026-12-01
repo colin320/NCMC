@@ -109,7 +109,8 @@ export const business = {
   reviews: [] as { name: string; town: string; text: string; source: string }[],
 
   /** Does the company file the CAMA permit for the client, or only explain the steps? */
-  handlesPermits: TODO('do they file the CAMA permit for the customer, or only explain the steps?'),
+  /** Client About copy (2026-12-01): help with design/layout and all CAMA, Army Corps and county/city permitting. */
+  handlesPermits: 'Help with design and layout plus all CAMA, Army Corps of Engineers and county/city permitting',
   leadTime: TODO('typical lead time from deposit to build'),
 } as const;
 

@@ -2,14 +2,12 @@
 import { getCollection, render } from 'astro:content';
 import { Image, getImage } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import ConfirmNote from '../../components/ConfirmNote.astro';
 import CtaBand from '../../components/CtaBand.astro';
-import Fact from '../../components/Fact.astro';
 import { ORG_ID } from '../../lib/schema';
 import { isConfirmed } from '../../data/business';
 
 export async function getStaticPaths() {
-  const projects = await getCollection('projects');
+  const projects = await getCollection('projects', ({ data }) => !data.draft);
   return projects.map((p) => ({ params: { slug: p.id }, props: { project: p } }));
 }
 const { project } = Astro.props;
@@ -42,7 +40,6 @@ const article = {
   schema={[article]}
   ogImage={d.photos[0]?.src}
 >
-  <ConfirmNote note={d.confirmNote} />
   <article class="container-x py-10 md:py-14">
     <p class="label-note">{d.town}, NC</p>
     <h1 class="mt-2 text-4xl md:text-6xl">{d.title}</h1>
@@ -55,7 +52,7 @@ const article = {
             {d.photos.map((p, i) => <Image src={p.src} alt={p.alt} widths={[400, 740]} sizes="(min-width: 640px) 50vw, 100vw" loading={i === 0 ? 'eager' : 'lazy'} class="w-full rounded-sm object-cover" />)}
           </div>
         ) : (
-          <div class="flex aspect-[16/9] items-center justify-center rounded-sm bg-tide p-6 text-center text-white/80">Project photos coming soon <span class="todo ml-1">TODO_CONFIRM: before/after photos</span></div>
+          <div class="flex aspect-[16/9] items-center justify-center rounded-sm bg-tide p-6 text-center text-white/80">Project photos coming soon</div>
         )}
         <div class="prose-ncmc mt-8"><Content /></div>
       </div>
@@ -66,7 +63,7 @@ const article = {
             <tbody>
               {d.specs.map((s) => <tr class="border-b border-rule last:border-0"><th scope="row" class="py-2 pr-3 font-semibold text-ink">{s.label}</th><td class="py-2">{s.value}</td></tr>)}
               <tr><th scope="row" class="py-2 pr-3 font-semibold text-ink">Location</th><td class="py-2">{d.town}, NC</td></tr>
-              <tr><th scope="row" class="py-2 pr-3 font-semibold text-ink">Completed</th><td class="py-2"><Fact value={d.year} /></td></tr>
+              {isConfirmed(d.year) && <tr><th scope="row" class="py-2 pr-3 font-semibold text-ink">Completed</th><td class="py-2">{d.year}</td></tr>}
             </tbody>
           </table>
         </div>
