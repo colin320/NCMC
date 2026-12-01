@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { getImage } from 'astro:assets';
 import { galleryImageUrls } from '../lib/gallery-images';
+import { upgrades } from '../data/upgrades';
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -13,6 +14,10 @@ export const GET: APIRoute = async ({ site }) => {
     { loc: new URL('/', s).toString(), images: gallery.map((g) => g.url) },
     { loc: new URL('/projects/', s).toString(), images: gallery.map((g) => g.url) },
   ];
+  const upgradeImages = await Promise.all(
+    upgrades.map(async (u) => new URL((await getImage({ src: u.src, format: 'webp', width: u.src.width })).src, s).toString()),
+  );
+  pages.push({ loc: new URL('/upgrades/', s).toString(), images: upgradeImages });
   for (const svc of await getCollection('services')) {
     if (!svc.data.image) continue;
     const img = await getImage({ src: svc.data.image, format: 'webp', width: Math.min(1600, svc.data.image.width) });

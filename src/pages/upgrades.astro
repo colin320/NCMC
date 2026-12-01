@@ -1,0 +1,37 @@
+---
+import { Image, getImage } from 'astro:assets';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { upgrades } from '../data/upgrades';
+import { imageGallerySchema } from '../lib/schema';
+
+const url = new URL('/upgrades/', Astro.site).toString();
+const ldImages = await Promise.all(
+  upgrades.map(async (u) => ({
+    url: new URL((await getImage({ src: u.src, format: 'webp', width: u.src.width })).src, Astro.site).toString(),
+    caption: `${u.title}${u.town ? `, ${u.town}, NC` : ''}`,
+    alt: `${u.alt}. ${u.description}`,
+    town: u.town,
+  })),
+);
+---
+<BaseLayout
+  title="Dock Upgrades & Add-Ons | Topsail Island & Hampstead, NC"
+  description="Fish cleaning stations, built-in fridges, benches, kayak landings and floating docks added to docks in Hampstead and on Topsail Island. (910) 465-1712"
+  breadcrumbs={[{ name: 'Upgrades', href: '/upgrades/' }]}
+  schema={[imageGallerySchema('Dock upgrades by NC Marine Construction', url, ldImages)]}
+>
+  <section class="container-x py-10 md:py-14">
+    <h1 class="text-4xl md:text-6xl">Dock Upgrades &amp; Add-Ons</h1>
+    <p class="answer-first mt-5">We add upgrades to new and existing docks in Hampstead, Surf City, Topsail Beach and North Topsail Beach: fish cleaning stations, cabinets with a mini fridge, built-in benches, kayak landings, covered platforms and floating docks. Each one is built to fit how you use your dock.</p>
+
+    <ul class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {upgrades.map((u, i) => (
+        <li>
+          <Image src={u.src} alt={u.alt} widths={[400, 740]} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" loading={i < 4 ? 'eager' : 'lazy'} class="aspect-[4/3] w-full rounded-[18px] object-cover" />
+        </li>
+      ))}
+    </ul>
+  </section>
+  <CtaBand heading="Want to add one of these to your dock?" />
+</BaseLayout>
