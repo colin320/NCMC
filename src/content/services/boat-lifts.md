@@ -29,7 +29,7 @@ faqs:
   - q: Can you put a lift on my existing dock?
     a: Often, yes. We inspect the pilings and framing first. If they won't carry the lift, we add or replace pilings before it goes in.
   - q: Do I need a permit for a boat lift?
-    a: In coastal North Carolina, a new boat lift generally goes through CAMA. We go over the permit path for your property at the estimate visit.
+    a: In coastal North Carolina, a new boat lift generally goes through CAMA. We handle the permitting for you.
   - q: Which boat lift brands do you install?
     a: A recent project of ours used a Tide Tamer lift. Ask about other brands and we'll tell you what fits the boat and the budget.
 related: [jet-ski-lifts, docks-piers, pilings]

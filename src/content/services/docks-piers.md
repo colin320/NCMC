@@ -14,7 +14,7 @@ included:
   - Treated timber pilings set to the depth the site calls for
   - Framing, railings and decking in pressure treated pine or composite
   - Covered platforms, stairs, benches, and fish-cleaning or storage stations
-  - A clear explanation of the CAMA and local permit steps
+  - All CAMA, Army Corps of Engineers and county/city permitting, handled for you
 costDrivers:
   - How far the walkway has to run to reach usable water
   - Platform size, and whether it has a roof
@@ -26,7 +26,7 @@ faqs:
   - q: How long does it take to build a dock on Topsail Island or in Hampstead?
     a: Permits and the schedule eat most of the time. Once those are in hand, a typical residential pier usually goes up in a matter of weeks. We give you a real schedule for your property when we come out.
   - q: Do I need a permit to build a new dock in North Carolina?
-    a: Yes. New docks and piers in North Carolina's 20 coastal counties go through the NC Division of Coastal Management under CAMA, usually on a general permit for a standard residential dock. Local building permits can apply as well. We walk you through it during the estimate.
+    a: Yes. New docks and piers in North Carolina's 20 coastal counties go through the NC Division of Coastal Management under CAMA, usually on a general permit for a standard residential dock. Local building permits can apply as well. We handle the permitting for you.
   - q: Should I choose composite or pressure treated decking?
     a: Treated pine costs less on day one. Composite costs more, splinters less, and a lot of the colors stay cooler underfoot. We can price the same dock both ways.
   - q: Can you add a roof or covered platform to my existing dock?
@@ -48,7 +48,7 @@ A fixed dock stays at one height. That's the usual pier on the Intracoastal Wate
 ## How a dock project works
 
 1. **Site visit.** We check the depth and the shoreline, look at the neighboring docks, and figure out how the equipment gets in.
-2. **Estimate and permits.** You get a written price. We explain the CAMA and local permit steps before you sign.
+2. **Estimate and permits.** You get a written price. We handle the CAMA, Army Corps and county permits.
 3. **Build.** Pilings go in first. Framing and decking follow.
 4. **Walk-through.** We walk the finished dock with you and talk about upkeep.
 

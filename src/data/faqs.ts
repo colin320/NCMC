@@ -39,7 +39,7 @@ export const permitFaqs: Faq[] = [
   },
   {
     q: 'Who applies for the permit?',
-    a: 'We help with design and layout as well as all CAMA, Army Corps of Engineers and county or city permitting. We explain which permits apply to your project when we come out.',
+    a: 'We do. We handle design and layout as well as all CAMA, Army Corps of Engineers and county or city permitting for your project.',
   },
 ];
 

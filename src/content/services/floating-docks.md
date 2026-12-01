@@ -27,7 +27,7 @@ faqs:
   - q: Can I add a floating dock to my existing pier?
     a: Usually, yes. Most of them connect with a hinged gangway. We check that the pier can take the connection first.
   - q: Do I need a CAMA permit for a floating dock?
-    a: New floating docks in coastal North Carolina generally need a CAMA permit, the same as other new docks. We explain which permit applies to your property during the estimate.
+    a: New floating docks in coastal North Carolina generally need a CAMA permit, the same as other new docks. We handle the permitting for you.
 related: [docks-piers, jet-ski-lifts, boat-lifts]
 projectTags: [floating-docks]
 ---

@@ -14,7 +14,7 @@ included:
   - Removal of the failing bulkhead where needed
   - Vinyl sheet piling, with a timber or other cap and wales
   - Tieback anchors, backfill and filter fabric
-  - A clear explanation of the CAMA and local permit steps
+  - All CAMA, Army Corps of Engineers and county/city permitting, handled for you
 costDrivers:
   - Length of wall (priced per linear foot)
   - Wall height and the sheet length it requires
@@ -28,7 +28,7 @@ faqs:
   - q: Is vinyl better than wood for a bulkhead?
     a: Vinyl sheet piling doesn't rot, and marine borers don't eat it the way they can eat wood. That's why a lot of owners pick vinyl now. Wood can cost less up front. We'll price both if you want to compare.
   - q: Do I need a permit to build or replace a bulkhead?
-    a: Bulkheads in coastal North Carolina generally need a CAMA permit. The type depends on the scope and the location. We explain what applies to your property at the estimate visit.
+    a: Bulkheads in coastal North Carolina generally need a CAMA permit. The type depends on the scope and the location. We handle the permitting for you.
   - q: How long does a seawall project take?
     a: It depends on the length of the wall, the access and the conditions. Permits often take longer than the build. We give you a real schedule after the site visit.
   - q: What brands of vinyl do you use?
