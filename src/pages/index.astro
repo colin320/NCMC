@@ -35,7 +35,8 @@ const slides = [
 ].map(byFile);
 const galleryLd = imageGallerySchema('Recent work by NC Marine Construction', new URL('/', Astro.site).toString(), await galleryImageUrls(Astro.site!));
 
-// Feature cards: every service gets a real photo where we have one that shows it.
+// Feature cards: only services with a real photo are shown on the home page (jet ski lifts
+// returns automatically once a photo is added here). Every service keeps its own page.
 const servicePhotos: Record<string, ReturnType<typeof byFile>> = {
   'docks-piers': byFile('pier-gazebo-marsh'),
   'floating-docks': byFile('fixed-pier-gangway'),
@@ -160,18 +161,12 @@ const quickTypes = projectTypes.filter((p) => p.value !== 'other');
       <a href="/services/" class="btn-secondary">All services</a>
     </div>
     <ul class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-      {services.map((s) => {
+      {services.filter((s) => servicePhotos[s.id]).map((s) => {
         const ph = servicePhotos[s.id];
         return (
           <li>
             <a href={`/services/${s.id}/`} class="group flex h-full flex-col overflow-hidden rounded-[18px] border border-rule bg-card no-underline transition-shadow duration-200 hover:shadow-[0_12px_40px_rgb(28_25_23/0.10)]">
-              {ph ? (
-                <Image src={ph.src} alt={ph.alt} widths={[400, 740]} sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" class="aspect-[16/10] w-full object-cover" />
-              ) : (
-                <span class="drafting-grid flex aspect-[16/10] w-full items-center justify-center bg-shallow p-5 text-sm text-muted">
-                  Project photos coming soon
-                </span>
-              )}
+              <Image src={ph.src} alt={ph.alt} widths={[400, 740]} sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" class="aspect-[16/10] w-full object-cover" />
               <span class="flex flex-1 flex-col p-5">
                 <span class="flex items-start justify-between gap-3">
                   <h3 class="text-xl">{s.data.name}</h3>
@@ -183,7 +178,7 @@ const quickTypes = projectTypes.filter((p) => p.value !== 'other');
           </li>
         );
       })}
-      <li class="lg:col-span-2">
+      <li class="sm:col-span-2 lg:col-span-3">
         <a href="#estimate" class="flex h-full min-h-56 flex-col justify-between rounded-[18px] bg-night p-6 text-white no-underline" data-event="estimate_cta" data-location="services_card">
           <span class="font-display text-2xl font-semibold leading-tight">Request a free estimate</span>
           <span>
