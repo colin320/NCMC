@@ -120,7 +120,7 @@ const quickTypes = projectTypes.filter((p) => p.value !== 'other');
         <p class="mt-4 text-sm text-white/80">Prefer to talk? Call <a href={telHref()} class="font-semibold text-white underline underline-offset-2" data-event="click_to_call" data-location="hero">{B.phones.office.display}</a></p>
 
         <dl class="mt-10 grid max-w-[640px] grid-cols-3 gap-4 border-t border-white/15 pt-6 text-sm">
-          <div><dt class="text-white/65">License</dt><dd class="mt-1 font-semibold text-white">{isConfirmed(B.license.number) ? `NC GC #${B.license.number}` : <span class="todo">TODO_CONFIRM</span>}</dd></div>
+          <div><dt class="text-white/65">License</dt><dd class="mt-1 font-semibold text-white">{B.licenseLabel}</dd></div>
           <div><dt class="text-white/65">Insured</dt><dd class="mt-1 font-semibold text-white">Fully insured</dd></div>
           <div><dt class="text-white/65">Since</dt><dd class="mt-1 font-semibold text-white">{isConfirmed(B.yearFounded) ? B.yearFounded : <span class="todo">TODO_CONFIRM</span>}</dd></div>
         </dl>
@@ -239,8 +239,7 @@ const quickTypes = projectTypes.filter((p) => p.value !== 'other');
     <div class="mt-6">
       <GallerySlider photos={slides} id="home-gallery" label="Recent work" />
     </div>
-    <p class="mt-2 text-sm"><span class="todo">TODO_CONFIRM: every photo is NCMC's own work (and photographer permission where needed)</span></p>
-  </section>
+      </section>
 
   <!-- 6. Process -->
   <section class="border-t border-rule">

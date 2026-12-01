@@ -55,26 +55,26 @@ export const business = {
     bio: TODO('short owner story (2 to 4 sentences)'),
   },
 
+  /** Confirmed by Dyno 2026-12-01. Must match the Google Business Profile exactly (NAP). */
   address: {
-    street: TODO('street address'),
-    city: TODO('city'),
+    street: '511 Sound Rd',
+    city: 'Holly Ridge',
     region: 'NC',
-    postalCode: TODO('ZIP'),
+    postalCode: '28445',
     country: 'US',
   },
   /** Lat/long of the shop/office, for schema `geo`. */
   geo: null as null | { lat: number; lng: number },
 
-  /** e.g. [{ days: 'Mon to Fri', opens: '07:00', closes: '17:00', schemaDays: ['Monday', ...] }] */
-  hours: [] as { days: string; opens: string; closes: string; schemaDays: string[] }[],
-  hoursText: TODO('business hours'),
+  /** Confirmed 2026-12-01. `opens`/`closes` are 24h for schema; `label` is what visitors see. */
+  hours: [
+    { days: 'Monday to Friday', label: '8 AM to 5 PM', opens: '08:00', closes: '17:00', schemaDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'] },
+  ] as { days: string; label: string; opens: string; closes: string; schemaDays: string[] }[],
 
-  license: {
-    number: TODO('NC General Contractor license #'),
-    classification: TODO('license classification'),
-  },
+  /** Client's chosen wording (2026-12-01): show this instead of a license number. */
+  licenseLabel: 'Licensed general contractor',
   insuranceCarrier: TODO('insurance carrier'),
-  yearFounded: TODO('year founded'),
+  yearFounded: '2015',
 
   /** Only fill with a real, current Google rating. Drives no schema until reviews are shown on-site. */
   googleRating: null as null | { rating: number; count: number },

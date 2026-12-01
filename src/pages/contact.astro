@@ -39,7 +39,7 @@ const B = business;
             <Fact value={B.address.city} />, {B.address.region} <Fact value={B.address.postalCode} />
           </address>
           <h2 class="mt-5 text-2xl">Hours</h2>
-          {B.hours.length ? <ul>{B.hours.map((h) => <li>{h.days}: {h.opens} to {h.closes}</li>)}</ul> : <p><Fact value={B.hoursText} /></p>}
+          <ul>{B.hours.map((h) => <li>{h.days}: {h.label}</li>)}</ul>
           <h2 class="mt-5 text-2xl">Service area</h2>
           <p>{B.serviceAreaSummary}: {B.areas.map((a) => a.name).join(', ')}.</p>
         </div>

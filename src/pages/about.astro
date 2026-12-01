@@ -33,7 +33,7 @@ const B = business;
         <h2 class="text-2xl">Credentials</h2>
         <dl class="mt-3 space-y-3 text-sm">
           <div><dt class="font-semibold">Legal name</dt><dd>{B.legalName}</dd></div>
-          <div><dt class="font-semibold">NC General Contractor license</dt><dd>#<Fact value={B.license.number} /> (<Fact value={B.license.classification} />)</dd></div>
+          <div><dt class="font-semibold">License</dt><dd>{B.licenseLabel}</dd></div>
           <div><dt class="font-semibold">Insurance</dt><dd>Licensed &amp; insured. Carrier: <Fact value={B.insuranceCarrier} /></dd></div>
           <div><dt class="font-semibold">Founded</dt><dd><Fact value={B.yearFounded} /></dd></div>
           <div><dt class="font-semibold">Warranty</dt><dd><Fact value={B.warranty} /></dd></div>

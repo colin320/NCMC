@@ -11,11 +11,11 @@ Launch gate: `npm run build && npm run check:placeholders` must report zero `TOD
 | Owner name | `src/data/business.ts` > `owner.name` | |
 | Owner story / bio | `business.ts` > `owner.bio` | 2 to 4 sentences, owner's words |
 | Owner headshot or crew photo | `src/pages/about.astro` | Replace placeholder box |
-| Street address, city, ZIP | `business.ts` > `address` | Must match GBP exactly (NAP). Also add `geo` lat/long |
-| Hours | `business.ts` > `hours` (structured) and remove `hoursText` usage | |
-| NC GC license # and classification | `business.ts` > `license` | BuildZoom lists "N.C. Marine Construction, Inc" |
+| ~~Street address~~ | done 2026-12-01 | 511 Sound Rd, Holly Ridge, NC 28445. Make GBP match exactly. Optional: add `geo` lat/long once confirmed from GBP |
+| ~~Hours~~ | done 2026-12-01 | Monday to Friday, 8 AM to 5 PM |
+| ~~License~~ | done 2026-12-01 | Client wording: "Licensed general contractor" (`licenseLabel`). No license number shown anywhere, including the footer |
 | Insurance carrier | `business.ts` > `insuranceCarrier` | |
-| Year founded | `business.ts` > `yearFounded` | Also update hero subhead in `src/pages/index.astro` |
+| ~~Year founded~~ | done 2026-12-01 | 2015 |
 | Google rating + count | `business.ts` > `googleRating` | Real, current numbers only; trust bar in `index.astro` |
 | Warranty terms | `business.ts` > `warranty` | |
 | Financing | `business.ts` > `financing` | Not rendered yet |
@@ -25,12 +25,12 @@ Launch gate: `npm run build && npm run check:placeholders` must report zero `TOD
 | Permits: do they handle CAMA + sealed drawings? | `business.ts` > `handlesPermits`, then update `faqs.ts` "Who applies for the permit?" and service copy | |
 | Lead time | `business.ts` > `leadTime` | Not rendered yet |
 | Publishable price ranges | Service page template `src/pages/services/[slug].astro` ("How much does it cost?") | Per-service figures; consider a `priceRange` field in each service file |
-| SMS consent wording | `src/components/EstimateForm.astro` | Per counsel |
+| ~~SMS consent wording~~ | done 2026-12-01 | Current wording approved by the client |
 | Privacy policy approval | `src/pages/privacy.astro` | Client/counsel review |
 | Dredging | removed 2026-11-19 | Client does not offer dredging. Do not add it back |
 | North Topsail project: year, photos, permission to name town, challenge/solution/timeline | `src/content/projects/north-topsail-beach-seawall-dock-lifts.md` | Client quote only if real |
 | Tide Tamer as the lift brand on that project | `boat-lifts.md` FAQ | Brief lists Tide Tamer as a supplier credit; confirm |
-| "Recent work" photos: confirm all are NCMC's own work. Towns per photo were provided by Dyno on 2026-11-19 (Hampstead: seawall pier, cabinet, composite covered pier; Topsail Beach: marsh gazebo, walkway build, gangway/floating dock; Surf City: long pier with lifts, twin lifts x2, pier bench); have the client verify | `src/data/gallery.ts` (home slider + projects page) | 7 photos supplied in chat; confirm all are NCMC's own work. The long-pier-with-two-lifts photo looks professionally shot: confirm photographer permission or credit |
+| ~~Photo permission~~ | done 2026-12-01 | Client confirmed permission to use all supplied photos. Towns per photo provided by Dyno 2026-11-19 (Hampstead: seawall pier, cabinet, composite covered pier; Topsail Beach: marsh gazebo, walkway build, gangway/floating dock; Surf City: long pier with lifts, twin lifts x2, pier bench) |
 
 ## 2. Other decisions (not rendered as placeholders)
 
@@ -41,7 +41,7 @@ Launch gate: `npm run build && npm run check:placeholders` must report zero `TOD
 - [ ] Can the office line (910) 465-1712 receive texts? It powers the "Text" button (`phones.text`). If not, point it at a textable number.
 - [ ] Branded email on the site domain (currently ncmarineinc@gmail.com).
 - [ ] www vs apex: `src/data/site-url.mjs`, then enforce with a Cloudflare redirect rule.
-- [ ] Brand palette and type: proposed v3 in docs/DESIGN.md (stone ink, brass CTA, deep teal; Playfair Display + Inter). Confirm against logo/truck wrap.
+- [ ] Brand palette and type: current direction in docs/DESIGN.md (dark theme, gold CTA, Outfit + Work Sans). Confirm against logo/truck wrap.
 - [ ] Jet ski / PWC lift photo needed (home service card shows "Project photos coming soon").
 - [ ] Higher resolution photos. Supplied photos are 740 px wide; the home hero needs ~1600 px+.
 - [ ] Photo upload on the estimate form (brief: optional). Not built yet: needs storage (e.g. Cloudflare R2) decided first.
